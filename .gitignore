@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Local auth fallback DB
+backend/ciproo_auth_v10.db
+
+# PyInstaller artifacts
+build/
+dist/
+*.spec
+
+# Packaging output
+Ciproo_Enterprise_v11/
